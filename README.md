@@ -10,3 +10,14 @@ Whether you are working on a solo assignment or a large team project, building g
 5. **Review code via Pull Requests:** Have a teammate review your changes before merging into `main` to catch bugs early and maintain code quality.
 6. **Never commit sensitive data:** Keep API keys, passwords, and environment files out of your repository by listing them in a `.gitignore` file.
 
+Below are some helpful resources that can help you understand clean workflows and Git practices:
+- **[GitHub Flow Documentation](https://github.com)** – GitHub's official guide to lightweight, branch-based collaboration and pull requests.
+- **[Pro Git Book](https://git-scm.com)** – A comprehensive, free reference covering core Git concepts and distributed workflows.
+- **[Atlassian Git Workflow Tutorials](https://atlassian.com)** – Visual comparisons of popular team models, including Feature Branch and Gitflow.
+- **[Conventional Commits](https://conventionalcommits.org)** – A specification for writing clear, standardized commit messages that keep project history readable.
+- **[Learn Git Branching](https://js.org)** – An interactive sandbox for practicing branching, merging, and rebasing step-by-step.
+
+
+With these resources, it can help you understand the core Git concepts and guide you in creating clean workflows.
+
+
